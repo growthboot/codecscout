@@ -1,0 +1,32 @@
+{
+  "name": "codecscout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Predict an image format and quality setting before encoding.",
+  "type": "module",
+  "exports": {
+    "types": "./src/index.d.ts",
+    "default": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/run.js",
+    "train": "node bench/train.js",
+    "bench:public": "node bench/public.js"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/growthboot/codecscout.git"
+  },
+  "homepage": "https://github.com/growthboot/codecscout",
+  "types": "./src/index.d.ts"
+}
